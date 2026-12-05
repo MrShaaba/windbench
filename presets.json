@@ -1,0 +1,190 @@
+[
+  {
+    "name": "Variable afternoon",
+    "scenario": {
+      "turbine": {
+        "rated_w": 10000,
+        "cut_in_mps": 3,
+        "rated_mps": 12,
+        "cut_out_mps": 25,
+        "ramp_w_per_minute": 1500
+      },
+      "battery": {
+        "capacity_wh": 8000,
+        "initial_wh": 2000,
+        "charge_limit_w": 5000,
+        "discharge_limit_w": 4000,
+        "charge_efficiency": 0.9,
+        "discharge_efficiency": 0.9
+      },
+      "periods": [
+        {
+          "id": "01",
+          "minutes": 30,
+          "wind_mps": 4,
+          "demand_w": 2000
+        },
+        {
+          "id": "02",
+          "minutes": 30,
+          "wind_mps": 7,
+          "demand_w": 3000
+        },
+        {
+          "id": "03",
+          "minutes": 30,
+          "wind_mps": 12,
+          "demand_w": 3000
+        },
+        {
+          "id": "04",
+          "minutes": 30,
+          "wind_mps": 14,
+          "demand_w": 4000
+        },
+        {
+          "id": "05",
+          "minutes": 30,
+          "wind_mps": 10,
+          "demand_w": 5000
+        },
+        {
+          "id": "06",
+          "minutes": 30,
+          "wind_mps": 5,
+          "demand_w": 5000
+        },
+        {
+          "id": "07",
+          "minutes": 30,
+          "wind_mps": 3,
+          "demand_w": 6000
+        },
+        {
+          "id": "08",
+          "minutes": 30,
+          "wind_mps": 26,
+          "demand_w": 6000
+        },
+        {
+          "id": "09",
+          "minutes": 30,
+          "wind_mps": 9,
+          "demand_w": 4000
+        },
+        {
+          "id": "10",
+          "minutes": 30,
+          "wind_mps": 12,
+          "demand_w": 3000
+        },
+        {
+          "id": "11",
+          "minutes": 30,
+          "wind_mps": 8,
+          "demand_w": 2000
+        },
+        {
+          "id": "12",
+          "minutes": 30,
+          "wind_mps": 5,
+          "demand_w": 2000
+        }
+      ]
+    }
+  },
+  {
+    "name": "Without storage",
+    "scenario": {
+      "turbine": {
+        "rated_w": 10000,
+        "cut_in_mps": 3,
+        "rated_mps": 12,
+        "cut_out_mps": 25,
+        "ramp_w_per_minute": 1500
+      },
+      "battery": {
+        "capacity_wh": 0,
+        "initial_wh": 0,
+        "charge_limit_w": 5000,
+        "discharge_limit_w": 4000,
+        "charge_efficiency": 0.9,
+        "discharge_efficiency": 0.9
+      },
+      "periods": [
+        {
+          "id": "01",
+          "minutes": 30,
+          "wind_mps": 4,
+          "demand_w": 2000
+        },
+        {
+          "id": "02",
+          "minutes": 30,
+          "wind_mps": 7,
+          "demand_w": 3000
+        },
+        {
+          "id": "03",
+          "minutes": 30,
+          "wind_mps": 12,
+          "demand_w": 3000
+        },
+        {
+          "id": "04",
+          "minutes": 30,
+          "wind_mps": 14,
+          "demand_w": 4000
+        },
+        {
+          "id": "05",
+          "minutes": 30,
+          "wind_mps": 10,
+          "demand_w": 5000
+        },
+        {
+          "id": "06",
+          "minutes": 30,
+          "wind_mps": 5,
+          "demand_w": 5000
+        },
+        {
+          "id": "07",
+          "minutes": 30,
+          "wind_mps": 3,
+          "demand_w": 6000
+        },
+        {
+          "id": "08",
+          "minutes": 30,
+          "wind_mps": 26,
+          "demand_w": 6000
+        },
+        {
+          "id": "09",
+          "minutes": 30,
+          "wind_mps": 9,
+          "demand_w": 4000
+        },
+        {
+          "id": "10",
+          "minutes": 30,
+          "wind_mps": 12,
+          "demand_w": 3000
+        },
+        {
+          "id": "11",
+          "minutes": 30,
+          "wind_mps": 8,
+          "demand_w": 2000
+        },
+        {
+          "id": "12",
+          "minutes": 30,
+          "wind_mps": 5,
+          "demand_w": 2000
+        }
+      ]
+    }
+  }
+]
